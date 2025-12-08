@@ -1,0 +1,22 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [
+    "static/chunks/47e5c_next_dist_build_polyfills_polyfill-nomodule.js"
+  ],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [
+    "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_2b81a49a._.js",
+    "static/chunks/47e5c_next_dist_compiled_react-dom_9e60a1de._.js",
+    "static/chunks/47e5c_next_dist_compiled_react-server-dom-turbopack_62876f66._.js",
+    "static/chunks/47e5c_next_dist_compiled_next-devtools_index_b95008d4.js",
+    "static/chunks/47e5c_next_dist_compiled_03e3177a._.js",
+    "static/chunks/47e5c_next_dist_client_37dea598._.js",
+    "static/chunks/47e5c_next_dist_648b5156._.js",
+    "static/chunks/47e5c_@swc_helpers_cjs_fc3a5f07._.js",
+    "static/chunks/Downloads_Pizzaria-master_a0ff3932._.js",
+    "static/chunks/turbopack-Downloads_Pizzaria-master_c8dd211d._.js"
+  ],
+  "pages": {},
+  "ampFirstPages": []
+}

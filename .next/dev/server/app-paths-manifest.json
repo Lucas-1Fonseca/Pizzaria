@@ -1,0 +1,4 @@
+{
+  "/pizzaria/compra/[id]/page": "app/pizzaria/compra/[id]/page.js",
+  "/pizzaria/page": "app/pizzaria/page.js"
+}

@@ -1,0 +1,114 @@
+/* [project]/app/components/components.module.css [app-client] (css) */
+.components-module__nMp0fW__header {
+  text-align: center;
+  color: #e0e0e0;
+  border-bottom: 1px solid;
+  padding: 1rem;
+  font-size: larger;
+  font-weight: bold;
+}
+
+.components-module__nMp0fW__header h1 {
+  opacity: 0;
+  color: #000;
+  animation: .8s ease-out forwards components-module__nMp0fW__bounce;
+}
+
+.components-module__nMp0fW__footer {
+  text-align: center;
+  color: #e0e0e0;
+  border-top: 1px solid;
+  padding: 1rem;
+}
+
+.components-module__nMp0fW__footer p {
+  opacity: 0;
+  color: #000;
+  font-size: small;
+  animation: 1s ease-out 1.4s forwards components-module__nMp0fW__bounce;
+}
+
+@keyframes components-module__nMp0fW__bounce {
+  0% {
+    opacity: 0;
+    transform: scale(.1)translateY(-100px);
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale(1)translateY(10px);
+  }
+
+  80% {
+    transform: translateY(-5px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.components-module__nMp0fW__card {
+  text-align: center;
+  color: #000;
+  background-color: #fff;
+  border-radius: 12px;
+  flex-direction: column;
+  height: 100%;
+  padding: 12px;
+  transition: all .3s;
+  display: flex;
+  box-shadow: 0 4px 6px #0000001a;
+}
+
+.components-module__nMp0fW__card:hover {
+  transform: scale(1.05);
+}
+
+.components-module__nMp0fW__imagemPizza {
+  object-fit: cover;
+  border-radius: 6px;
+  width: 100%;
+  height: 160px;
+}
+
+.components-module__nMp0fW__nomePizza {
+  margin: .5rem 0 .25rem;
+  font-size: large;
+  font-weight: bold;
+}
+
+.components-module__nMp0fW__descricao {
+  color: #789;
+  flex-grow: 1;
+  margin: .5rem 0 1rem;
+  line-height: 1.4;
+}
+
+.components-module__nMp0fW__preco {
+  margin: auto 0 0;
+  font-size: large;
+  font-weight: bold;
+}
+
+.components-module__nMp0fW__botaoComprar {
+  cursor: pointer;
+  color: #fff;
+  background-color: red;
+  border: none;
+  border-radius: 6px;
+  margin-top: .5rem;
+  padding: .3em 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .15s;
+  display: inline-block;
+}
+
+.components-module__nMp0fW__botaoComprar:hover, .components-module__nMp0fW__botaoComprar:focus {
+  background-color: #c00000;
+  transform: translateY(-2px);
+}
+
+/*# sourceMappingURL=app_components_components_module_css_bad6b30c._.single.css.map*/
